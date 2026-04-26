@@ -19,7 +19,7 @@ const skills = [
 const experience = [
   {
     role: "Founder | Zen Aura",
-    period: "2024 – Present · Pune, India",
+    period: "2025 – Present · Pune, India",
     active: true,
     points: [
       "Founded and managed Zen Aura, a small-scale home décor brand specialising in candles, macramé, and handcrafted décor products.",
@@ -30,7 +30,7 @@ const experience = [
   },
   {
     role: "Operations Executive | Mulberry Garden House",
-    period: "2022 - 2024 · Pune, India",
+    period: "2023 - 2025 · Pune, India",
     active: false,
     points: [
       "Managed daily store operations, including sales, inventory control, and customer handling, ensuring smooth workflow and consistent service delivery.",
