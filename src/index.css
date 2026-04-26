@@ -1,0 +1,143 @@
+/* Custom Font: TAN_PEARL - Exclusive usage for "Zen Aura" brand headings */
+@font-face {
+  font-family: 'TAN_PEARL';
+  src: url('./assets/fonts/TAN_PEARL.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+.font-tan-pearl {
+  font-family: 'TAN_PEARL', 'Georgia', 'Times New Roman', serif !important;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap');
+
+@layer base {
+  :root {
+    --background: 38 30% 96%;
+    --foreground: 30 15% 12%;
+
+    --card: 38 30% 98%;
+    --card-foreground: 30 15% 12%;
+
+    --popover: 38 30% 98%;
+    --popover-foreground: 30 15% 12%;
+
+    --primary: 30 15% 12%;
+    --primary-foreground: 38 30% 96%;
+
+    --secondary: 36 20% 90%;
+    --secondary-foreground: 30 15% 12%;
+
+    --muted: 36 15% 88%;
+    --muted-foreground: 30 10% 40%;
+
+    --accent: 35 65% 52%;
+    --accent-foreground: 30 15% 12%;
+    --accent-glow: 38 85% 65%;
+
+    --destructive: 0 70% 45%;
+    --destructive-foreground: 38 30% 96%;
+
+    --border: 30 15% 85%;
+    --input: 30 15% 85%;
+    --ring: 35 65% 52%;
+
+    --radius: 0.25rem;
+
+    --surface: 36 25% 93%;
+    --surface-elevated: 38 30% 98%;
+
+    --gradient-glow: radial-gradient(circle at 50% 40%, hsl(35 85% 60% / 0.25), transparent 60%);
+    --gradient-fade: linear-gradient(180deg, transparent, hsl(var(--background)));
+    --shadow-elegant: 0 40px 80px -20px hsl(30 30% 20% / 0.15);
+    --shadow-glow: 0 0 80px hsl(35 85% 60% / 0.3);
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 30 10% 6%;
+    --foreground: 38 25% 92%;
+
+    --card: 30 10% 8%;
+    --card-foreground: 38 25% 92%;
+
+    --popover: 30 10% 8%;
+    --popover-foreground: 38 25% 92%;
+
+    --primary: 38 25% 92%;
+    --primary-foreground: 30 10% 6%;
+
+    --secondary: 30 8% 14%;
+    --secondary-foreground: 38 25% 92%;
+
+    --muted: 30 8% 14%;
+    --muted-foreground: 36 12% 62%;
+
+    --accent: 35 75% 58%;
+    --accent-foreground: 30 10% 6%;
+    --accent-glow: 38 90% 68%;
+
+    --destructive: 0 60% 40%;
+    --destructive-foreground: 38 25% 92%;
+
+    --border: 30 8% 18%;
+    --input: 30 8% 18%;
+    --ring: 35 75% 58%;
+
+    --surface: 30 10% 9%;
+    --surface-elevated: 30 10% 11%;
+
+    --gradient-glow: radial-gradient(circle at 50% 40%, hsl(35 90% 60% / 0.35), transparent 60%);
+    --gradient-fade: linear-gradient(180deg, transparent, hsl(var(--background)));
+    --shadow-elegant: 0 40px 80px -20px hsl(0 0% 0% / 0.6);
+    --shadow-glow: 0 0 100px hsl(35 90% 60% / 0.4);
+  }
+}
+
+@layer base {
+  * { @apply border-border; }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Inter', sans-serif;
+    font-feature-settings: "ss01", "cv11";
+  }
+  html { scroll-behavior: smooth; }
+  .font-serif { font-family: 'Cormorant Garamond', serif; }
+}
+
+@layer utilities {
+  .glow-bg { background: var(--gradient-glow); }
+  .shadow-elegant { box-shadow: var(--shadow-elegant); }
+  .shadow-glow { box-shadow: var(--shadow-glow); }
+  .text-balance { text-wrap: balance; }
+  .scrollbar-hide::-webkit-scrollbar { display: none; }
+  .scrollbar-hide { scrollbar-width: none; }
+
+  @keyframes flicker {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    25% { opacity: 0.85; transform: scale(1.02); }
+    50% { opacity: 0.95; transform: scale(0.99); }
+    75% { opacity: 0.9; transform: scale(1.01); }
+  }
+  .flicker { animation: flicker 4s ease-in-out infinite; }
+
+  @keyframes marquee {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+  .marquee { animation: marquee 40s linear infinite; }
+}
